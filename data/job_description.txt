@@ -1,0 +1,3 @@
+We are looking for a Data Science intern with strong knowledge of
+Python, Machine Learning, NLP, pandas, numpy, and scikit-learn.
+Experience with projects and data analysis is preferred.
